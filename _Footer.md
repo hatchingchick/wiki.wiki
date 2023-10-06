@@ -1,0 +1,1 @@
+![荒らし連合軍](https://cdn.discordapp.com/attachments/1148958532742418636/1155124297715699712/unknown-3.png)
