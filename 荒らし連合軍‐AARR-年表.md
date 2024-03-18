@@ -7,6 +7,7 @@
 # 2020/04/19 荒らし連合軍がきょーたの管理するフラゲチャットを荒らす
 ![フラゲチャット](https://i.imgur.com/v4j76Vf.png)
 画像のベイダー卿はaaru
+ 
 https://wiki3.jp/furagame/page/23
 フラゲチャット側の記録
 
