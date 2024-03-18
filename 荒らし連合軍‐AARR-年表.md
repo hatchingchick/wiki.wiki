@@ -8,7 +8,7 @@
 https://wiki3.jp/furagame/page/23
 
 # 2020/06/15 身内鯖だった荒連が公開鯖を作る。初代荒らし連合軍(AARR)の設立
-![荒らし連合軍](blob:https://i.imgur.com/6Tu5Zax.png)
+![荒らし連](https://i.imgur.com/6Tu5Zax.png)
 
 # 2020/07/24 メンバー数が500人を突破
 
