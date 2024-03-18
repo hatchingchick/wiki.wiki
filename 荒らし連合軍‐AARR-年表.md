@@ -6,8 +6,9 @@
 
 # 2020/04/19 荒らし連合軍がきょーたの管理するフラゲチャットを荒らす
 ![フラゲチャット](https://i.imgur.com/v4j76Vf.png)
-ベイダー(aaru)
+画像のベイダー卿はaaru
 https://wiki3.jp/furagame/page/23
+フラゲチャット側の記録
 
 # 2020/06/15 身内鯖だった荒連が公開鯖を作る。初代荒らし連合軍(AARR)の設立
 ![荒らし連](https://i.imgur.com/6Tu5Zax.png)
