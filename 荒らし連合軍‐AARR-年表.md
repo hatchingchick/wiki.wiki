@@ -36,6 +36,9 @@ https://www.youtube.com/live/L1Dz0qawykw?si=8ujOgoFOwvwR53nO
 # 2021/06/25 騒動の末サーバーが消える
            再建荒らし連合軍(3代目AARR)、Freeze(新組織)が出来る
            再建荒連とFreezeの戦争の開始
+# 2021/07/08 荒らし連合軍工作系youtuber荒らし事件 
+きすみが謎の外人にnukeされ建て直した荒らし連合軍が荒らした為、荒らし連合軍がnukeの犯人だと疑われた
+"2000人いたDiscord サーバーを爆破されま した。犯人を潰します。【ブチギレ】"とのタイトルで動画を投稿し、コメ欄で荒らし連合軍に対して社会に出て働きなさいとの表明をした
 
 # 2021/10/26 通報攻撃でFreezeが鯖banされた後共栄圏と合併
 ![Freeze削除](https://i.imgur.com/ZQg8SZA.png)
