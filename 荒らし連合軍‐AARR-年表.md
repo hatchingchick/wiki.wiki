@@ -2,6 +2,7 @@
 ![フォートナイトちゃんねる](https://i.imgur.com/BbzEplo.png)
 
 # 2020/04/ 荒らし連合軍がfeederからdiscordに来る
+![荒らしロゴ](https://i.imgur.com/AfUmq7A.jpeg)
 
 # 2020/04/19 荒らし連合軍がきょーたの管理するフラゲチャットを荒らす
 ![フラゲチャット](https://i.imgur.com/v4j76Vf.png)
