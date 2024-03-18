@@ -12,7 +12,7 @@
 2020/12/06 AARRのサーバーがBANされる。(2代目AARR設)
 
 2021/03/05 SkyNetwork戦争 韓国人が襲来
-`https://www.youtube.com/live/L1Dz0qawykw?si=8ujOgoFOwvwR53nO`
+https://www.youtube.com/live/L1Dz0qawykw?si=8ujOgoFOwvwR53nO
 
 2021/04/13 荒らし共産党(後の荒らし共栄圏)が誕生
 
