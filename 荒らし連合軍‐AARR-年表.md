@@ -41,7 +41,8 @@ https://www.youtube.com/live/L1Dz0qawykw?si=8ujOgoFOwvwR53nO
 
 # 2021/11/11 AARRが大規模鯖のtwitter2を通報し鯖banさせる ヤフーニュースに載る
 ![ヤフーニュース](https://i.imgur.com/ZYlZaHo.png)
-2021/11/?? 再建荒らし連合軍が鯖ban(4代目AARR設)
+
+# 2021/11/?? 再建荒らし連合軍が鯖ban(4代目AARR設)
 
 # 2022/01/29 一部管理者が権限乱用しクーデターを起こす 二スラムが荒連を吸収すると宣言し一時的に占領される
 ![クーデター](https://image02.seesaawiki.jp/d/o/discord-kaiwai-memo/d9c16ba0f8aded8d.png)
