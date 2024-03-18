@@ -23,6 +23,7 @@
            再建荒連とFreezeの戦争の開始
 
 2021/10/26 通報攻撃でFreezeが鯖banされた後共栄圏と合併
+![AARRのログ](https://i.imgur.com/c8pxUZE.png)
 
 2021/11/11 AARRが大規模鯖のtwitter2を通報し鯖banさせる ヤフーニュースに載る
 
