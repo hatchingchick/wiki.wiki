@@ -1,6 +1,8 @@
 # 2020以前 野鳥先輩氏が荒らし連合軍を作りフォートナイトちゃんねるやワザップを荒らす
 ![フォートナイトちゃんねる](https://i.imgur.com/BbzEplo.png)
 
+# 2020/03/12 荒らし連合軍がfeederチャットのルートレイクを荒らす
+
 # 2020/04/ 荒らし連合軍がfeederからdiscordに来る
 ![荒らしロゴ](https://i.imgur.com/AfUmq7A.jpeg)
 
