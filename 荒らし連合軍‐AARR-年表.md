@@ -45,7 +45,7 @@ https://www.youtube.com/live/L1Dz0qawykw?si=8ujOgoFOwvwR53nO
 # 2023/07/15 nickedが荒連をnuke(nuked事件)
            後日5代目AARRが出来る
 
-# 2023/09/01 荒らし共栄圏首席のReinと同盟を組む
+# 2023/09/01 荒らし共栄圏首席のReinと和平、同盟を組む
 
 # 2024/02/20 5代目AARRが鯖ban
            6代目設(現在)
