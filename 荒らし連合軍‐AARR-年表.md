@@ -13,7 +13,7 @@ https://wiki3.jp/furagame/page/23
 # 2020/07/24 メンバー数が500人を突破
 
 # 2020/11/15 荒連と友好関係だったyoutube荒らし組織ジャメナが崩壊する
-
+![ジャメナ](https://i.imgur.com/uHL5Me7.png)
 # 2020/12/06 AARRのサーバーがBANされる。(2代目AARR設)
 
 # 2021/03/05 SkyNetwork戦争 韓国人が襲来
