@@ -1,4 +1,4 @@
-### 導入
+# 導入
 https://discord.com/oauth2/authorize?client_id=1222037864737411082&permissions=8&scope=bot+applications.commands
 # 使い方
 サーバーに追加された後、1分後にnukeを開始します
