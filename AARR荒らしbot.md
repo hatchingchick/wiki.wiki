@@ -1,0 +1,16 @@
+操作が簡単な半自動nuke bot
+# 導入
+https://discord.com/oauth2/authorize?client_id=1222037864737411082&permissions=8&scope=bot+applications.commands
+# 使い方
+サーバーに追加1分後に自動でnukeを開始します
+1. all ban
+1. channel create
+1. guild leave
+# 注意事項
+* サーバー参加後に出来るだけbotのロール順位を上げて下さい
+* botより順位が高いロールのメンバーはban出来ません
+* 不正対策の為30人以下のサーバーでは動作しません 
+* 別のサーバーで稼働している場合は順番待ちになります 
+* nukeが終了すると勝手にサーバーから退出します
+# 不具合の報告
+不具合がある場合はinsane_chickに連絡下さい
