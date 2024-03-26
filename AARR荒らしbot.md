@@ -7,6 +7,12 @@
 (一号が混雑している時用)
 # 使い方
 サーバーに追加1分後に自動でnukeを開始します
+* Bot導入
+* ↓
+* Botのロール順位をを上げる
+* ↓
+* 1分後に自動で起動
+### nukeの流れ
 1. all ban
 1. channel delete
 1. channel create
