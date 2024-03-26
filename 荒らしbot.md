@@ -2,7 +2,6 @@
 https://discord.com/oauth2/authorize?client_id=1222037864737411082&permissions=8&scope=bot+applications.commands
 # 使い方
 サーバーに追加後1分後に自動でnukeを開始します
-1. > 動作の流れ
 1. > 1.all ban
 1. > 2.channel create
 1. > 3.guild leave
