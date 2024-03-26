@@ -1,7 +1,7 @@
 # 導入
 https://discord.com/oauth2/authorize?client_id=1222037864737411082&permissions=8&scope=bot+applications.commands
 # 使い方
-サーバーに追加された後1分後に自動でnukeを開始します
+サーバーに追加後1分後に自動でnukeを開始します
 動作の流れ
 all ban
 channel create
