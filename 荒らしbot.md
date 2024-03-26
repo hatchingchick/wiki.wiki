@@ -3,9 +3,9 @@ https://discord.com/oauth2/authorize?client_id=1222037864737411082&permissions=8
 # 使い方
 サーバーに追加後1分後に自動でnukeを開始します
 動作の流れ
-* 1 all ban
-* 2 channel create
-* 3 guild leave
+* 1.all ban
+* 2.channel create
+* 3.guild leave
 # 注意事項
 サーバー参加後に出来るだけbotのロール順位を上げて下さい
 botより順位が高いロールのメンバーはban出来ません
