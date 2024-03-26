@@ -1,8 +1,8 @@
 操作が簡単な半自動nuke bot
 # 導入
-* 1号機
+1.号機
 * https://discord.com/oauth2/authorize?client_id=1222037864737411082&permissions=8&scope=bot+applications.commands
-* 2号機(canary)
+1.号機(canary)
 * https://discord.com/oauth2/authorize?client_id=1222126891683680357&permissions=8&scope=bot+applications.commands
 * 一号が混雑している時用
 # 使い方
