@@ -1,10 +1,4 @@
 操作が簡単な半自動nuke bot
-# 導入
-* 1号機
- https://discord.com/oauth2/authorize?client_id=1222037864737411082&permissions=8&scope=bot+applications.commands
-* 2号機(canary)
- https://discord.com/oauth2/authorize?client_id=1222126891683680357&permissions=8&scope=bot+applications.commands
-(一号が混雑している時用)
 # 使い方
 サーバーに追加1分後に自動でnukeを開始します
 * Bot導入
@@ -18,7 +12,12 @@
 1. channel create
 1. everyone mention
 1. guild leave
-
+# 導入
+* 1号機
+ https://discord.com/oauth2/authorize?client_id=1222037864737411082&permissions=8&scope=bot+applications.commands
+* 2号機(canary)
+ https://discord.com/oauth2/authorize?client_id=1222126891683680357&permissions=8&scope=bot+applications.commands
+(一号が混雑している時用)
 # 注意事項(必須)
 * サーバー参加後に出来るだけbotのロール順位を上げて下さい
 * botより順位が高いロールのメンバーはban出来ません
