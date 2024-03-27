@@ -8,7 +8,6 @@
 * 1分後に自動で起動
 ### nukeの流れ
 1. all ban
-1. role create
 1. emoji delete
 1. channel delete
 1. channel create
