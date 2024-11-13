@@ -1,11 +1,8 @@
 操作が簡単なwebhook nuke bot
 # 使い方
-https://discord.com/oauth2/authorize?client_id=1305970243184889938&permissions=1689574099638336&integration_type=0&scope=bot
-webhook巣パムは遅いので1チャンネルのみ
-(webhookかチャンネルが消された場合は別チャンネルで自動取得)
-
 コマンド 
 ``!aarr``webhook〇パム
+(webhookかチャンネルが消された場合は別チャンネルで自動取得)
 
 ``!test``メッセージ〇パム
 
