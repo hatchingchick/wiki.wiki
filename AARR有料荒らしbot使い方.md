@@ -17,8 +17,7 @@ DMで指定する場合(推奨)
 例：!nuke @everyonediscord.gg/test 74862553921
 
 ## リンク
-https://discord.com/oauth2/authorize?client_id=1313445635722313758&permissions=8&integration_type=0&scope=bot
-
+https://discord.com/oauth2/authorize?client_id=1314096660552618024&permissions=8&integration_type=0&scope=bot
 
 ## 注意事項(必須)
 * AARR内で仮想通貨botなどを使用してライセンス契約をしないと使用できません
