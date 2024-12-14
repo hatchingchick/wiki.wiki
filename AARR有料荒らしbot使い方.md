@@ -21,7 +21,7 @@ botのDMでコマンド使用可能
 https://discord.com/oauth2/authorize?client_id=1314096660552618024&permissions=8&integration_type=0&scope=bot
 
 ## 注意事項(必須)
-* 全員にDM送信が完了するまで時間がかかる場合はあります
+* 全員にDM送信が完了するまで時間がかかる場合があります
 * AARR内で仮想通貨botなどを使用して契約をしないと使用できません
 * サーバー参加後に出来るだけbotのロール順位を上げて下さい
 * botより順位が高いロールのメンバーはban出来ません
